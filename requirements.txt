@@ -1,2 +1,7 @@
-streamlit
-demucs
+# Core dependencies
+streamlit>=1.28.0
+demucs>=4.0.0
+
+# Audio processing (optional, for duration detection)
+# Uncomment if you want audio metadata features
+# ffmpeg-python>=0.2.0
